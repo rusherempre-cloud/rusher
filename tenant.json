@@ -1,0 +1,19 @@
+{
+  "tenantId": "rest-costa-sitges",
+  "name": "Restaurante Costa",
+  "domain_allowlist": ["https://restaurantecosta.com", "https://www.restaurantecosta.com"],
+  "languages": ["es", "en"],
+  "fallback": "¿Reserva, menú u horario?",
+  "faq": {
+    "hours": "L–D 12:00–23:00",
+    "address": "Carrer Major 12, Sitges",
+    "menu_url": "https://restaurantecosta.com/menu"
+  },
+  "reservation_settings": {
+    "notify_email": "reservas@restaurantecosta.com"
+  },
+  "handoff": {
+    "email": "info@restaurantecosta.com",
+    "whatsapp": "34600111222"
+  }
+}

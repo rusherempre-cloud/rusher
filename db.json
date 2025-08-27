@@ -1,0 +1,32 @@
+{
+  "tenants": [
+    {
+      "tenantId": "demo-tenant",
+      "name": "Demo Business",
+      "domain_allowlist": [
+        "*"
+      ],
+      "languages": [
+        "es",
+        "en",
+        "fr"
+      ],
+      "fallback": "¿Te ayudo con una reserva, ver el menú o saber el horario?",
+      "faq": {
+        "hours": "L–D 12:00–23:00",
+        "address": "Carrer Major 12, Sitges",
+        "menu_url": "https://ejemplo.com/menu"
+      },
+      "reservation_settings": {
+        "notify_email": ""
+      },
+      "handoff": {
+        "email": "info@ejemplo.com",
+        "whatsapp": ""
+      }
+    }
+  ],
+  "chats": [],
+  "reservations": [],
+  "leads": []
+}
